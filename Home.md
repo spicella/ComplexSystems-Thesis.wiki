@@ -6,4 +6,4 @@
 * 10 March 2020: First v0 of the code in Python with proper I/O 
 * 11 March 2020: Discussion about the code with Ivan, troubleshooting and fixes to the foundations of the code
 * 13 March 2020: First v0 version of the code in Julia, at a first glance a factor 10-50 faster in computation (still easy to read outputs missing)
-
+* 14-15 March 2020: v1 of the code in Python and Julia. ++ optimization in Py: splitting is sometimes observed for some initial conditions, longer run is needed..! Julia has been more difficult to optimize and still many steps required-->parallelize?
