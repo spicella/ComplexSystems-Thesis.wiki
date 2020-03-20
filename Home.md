@@ -9,3 +9,4 @@
 * 14-15 March 2020: v1 of the code in Python and Julia. ++ optimization in Py: splitting is sometimes observed for some initial conditions, longer run is needed..! Julia has been more difficult to optimize and still many steps required-->parallelize?
 * 17-18 March 2020: running pre-preliminary simulations.
 * 18 March 2020: Optimization and tests for multithread. It has been checked that the exact same numerical results are obtained and a computational times are reduced by 1/3.
+* 19-20 March 2020: Waiting for results (one simulation up to t=1e5 with dt=.005 takes 18h approximately, *MacBook late 2015, 1.1 GHz Intel Core M*) and repo updates
