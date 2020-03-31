@@ -10,3 +10,5 @@
 * 17-18 March 2020: running pre-preliminary simulations.
 * 18 March 2020: Optimization and tests for multithread. It has been checked that the exact same numerical results are obtained and a computational times are reduced by 1/3.
 * 19-20 March 2020: Waiting for results (one simulation up to t=1e5 with dt=.005 takes 18h approximately, *MacBook late 2015, 1.1 GHz Intel Core M*) and repo updates
+* 21-28 March 2020: Trying to convert Ivan's code from Matlab to Julia, motivated by https://github.com/SciML/MATLABDiffEq.jl, no results obtained for N>150 for memory pressure issue.
+* 29-31 March 2020: Using Matlab code from Ivan to obtain data, then Python routine for analysis and plot. Comparison with exact results ODE vs CME
