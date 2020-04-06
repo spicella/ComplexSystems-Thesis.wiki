@@ -12,3 +12,4 @@
 * 19-20 March 2020: Waiting for results (one simulation up to t=1e5 with dt=.005 takes 18h approximately, *MacBook late 2015, 1.1 GHz Intel Core M*) and repo updates
 * 21-28 March 2020: Trying to convert Ivan's code from Matlab to Julia, motivated by https://github.com/SciML/MATLABDiffEq.jl, no results obtained for N>150 for memory pressure issue.
 * 29-31 March 2020: Using Matlab code from Ivan to obtain data, then Python routine for analysis and plot. Comparison with exact results ODE vs CME
+* 6 April 2020: Attempt for a generalized version of system of CME solver in Julia
