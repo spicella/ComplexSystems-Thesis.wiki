@@ -17,3 +17,7 @@
      * Julia and Matlab code: results are now matching!
      * SIR analytically studied
      * First sets of results
+* 20 April - 5 May 2020: SIS model 
+     * SIS in Matlab + analysis (multiple corrections and updates needed)
+     * SSA implementation
+     * Time series analysis of the SSA and Maximum Likelihood Method between CME and SSA
